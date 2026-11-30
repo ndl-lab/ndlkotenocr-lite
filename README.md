@@ -6,7 +6,9 @@ NDL古典籍OCR-Liteは、江戸期以前の和古書、清代以前の漢籍と
 
 GPUを必要としないOCR処理に特徴があり、ノートパソコン等の一般的な家庭用コンピュータやOS環境において高速に実行可能です。
 
-Windows(Windows 10)、Intel Mac(macOS Sequoia)及びLinux(Ubuntu 22.04)環境において動作確認しています。
+NDL古典籍OCR-Liteの動作には、メモリ及びディスクに1GB程度の空きが必要です。
+
+Windows(Windows 11)、Intel Mac(macOS Sequoia)及びLinux(Ubuntu 22.04)環境において動作確認しています。
 
 資料により得意・不得意がありますが[NDL古典籍OCR ver.3](https://github.com/ndl-lab/ndlkotenocr_cli)と比較するとテキスト化精度が2%程度低下することが分かっています。今後、精度についてもNDL古典籍OCRと同等以上の水準を目指して改善を図ります。
 
