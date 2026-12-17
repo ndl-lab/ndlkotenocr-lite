@@ -147,3 +147,11 @@ python3 convert2onnx.py
 parseq-ndl-32x384-tiny-10.onnxが生成されます。
 
 NDL古典籍OCR-Liteで利用する場合は、--rec-weightsオプションでonnxファイルのパスを指定してください。
+
+## pytorchチェックポイントファイルの提供（ファインチューニング用途を想定）
+### ■NDL古典籍OCR-Lite ver1
+#### RTMDet
+https://lab.ndl.go.jp/dataset/ndlkotensekiocr-lite/ver1_models/rtmdet-s-1280x1280.pth
+
+#### parseq
+https://lab.ndl.go.jp/dataset/ndlkotensekiocr-lite/ver1_models/parseq-ndl-32x384-tiny-10.ckpt 
